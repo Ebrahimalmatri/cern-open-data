@@ -1,7 +1,8 @@
 # 01 · My first analysis: dimuon mass spectrum and the Z boson
 
-My first hands-on analysis, written by me step by step in Google Colab.
-أول تحليل كتبته بنفسي خطوة بخطوة في Google Colab.
+This is my first analysis of real data from CERN. I wrote it step by step in Google Colab, using CMS collision data from the CERN Open Data portal.
+
+I'm still a beginner in particle physics, so I worked through it with help from Claude (Anthropic's AI assistant) as a learning guide: it explained the physics and helped me understand and debug each step.
 
 **Notebook:** [`dimuon_first_analysis.ipynb`](dimuon_first_analysis.ipynb) (outputs and plots are saved in it, so GitHub shows them directly).
 
